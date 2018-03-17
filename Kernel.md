@@ -1,5 +1,5 @@
-# Klasa kernel
+# Klasa `kernel`
 ## Metody
-### __construct
+### `__construct`
 Konstruktor klasy.
 
